@@ -16,7 +16,7 @@ Following this allows you to conveniently debug the plugin from within IntelliJ.
 1. Get dependency sources and docs: Top right corner of IntelliJ houses the search anything toolbar; type in "Download", choose _Download Sources And Documentation_.
 1. Go to _File -> Project Structure_; Click on SDKs, make sure the JAVA 8 sdk is used (for me JDK HOME is `/home/MYUSER/miniconda3/envs/java`).
    Make sure this SDK is selected as project SDK and also check that _Project Language Level_ is _8 ..._.
-1. create a new file in `src/main/test` called `DebugIJ.java` with the following contents:
+1. create a new file in `src/main/test/java/org/ilastik/ilastik4ij` called `DebugIJ.java` with the following contents:
    ```java
    package org.ilastik.ilastik4ij;
 
