@@ -26,7 +26,7 @@ Following this allows you to conveniently debug the plugin from within IntelliJ.
        public static void main(String[] args) {
            ImageJ ij = new ImageJ();
            ij.launch(args);
-           ij.log().info("Hello, ilastik4ij!");
+           ij.log().info("Hello from ilastik4ij!");
 
            // ij.command().run(IlastikCommand.class, true);
        }
