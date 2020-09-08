@@ -4,9 +4,9 @@ Summary of setting up a development environment for the non-java-aware people (s
 Following this allows you to conveniently debug the plugin from within IntelliJ.
 
 1. Download and install [IntelliJ IDEA](https://www.jetbrains.com/idea/download)
-1. Obtain jdk - I'm using conda to manage my java versions, so
+1. Obtain jdk - I'm using conda to manage java versions, so
    ```bash
-   coda create -n java -c conda-forge openjdk=8 maven
+   conda create -n java -c conda-forge openjdk=8 maven
    ```
 1. clone the ilastik4ij repo
    ```bash
